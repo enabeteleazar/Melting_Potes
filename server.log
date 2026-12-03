@@ -1,0 +1,5 @@
+  ➜  Local:   http://localhost:5188/
+  ➜  Network: http://192.168.1.22:5188/  wlx2887bac73e26
+  ➜  Network: http://100.73.78.48:5188/  tailscale0
+  ➜  Network: http://172.18.0.1:5188/    br-570ed62aca75
+  ➜  Network: http://172.17.0.1:5188/    docker0
