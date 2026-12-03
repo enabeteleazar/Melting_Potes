@@ -1,0 +1,25 @@
+
+{
+  "name": "melting-potes",
+  "private": true,
+  "version": "1.0.1",
+  "type": "module",
+  "packageManager": "pnpm@12.24.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5184 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 5184 --strictPort",
+    "start": "bash scripts/start.sh",
+    "stop": "bash scripts/stop.sh",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
+

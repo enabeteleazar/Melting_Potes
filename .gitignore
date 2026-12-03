@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel
+.env*
+meltingPotes/
+node_modules/
+dist/
+.server.pid
+server.log
